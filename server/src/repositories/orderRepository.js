@@ -86,8 +86,11 @@ function compras(userId) {
 // Histórico do vendedor
 function vendas(userId) {
     const encomendas = db.prepare(`
-        SELECT DISTINCT o.*
+        SELECT DISTINCT
+            o.*,
+            u.username AS buyer_name
         FROM orders o
+        JOIN users u ON u.id = o.buyer_id
         JOIN order_items oi ON oi.order_id = o.id
         JOIN products p ON p.id = oi.product_id
         WHERE p.seller_id = ?

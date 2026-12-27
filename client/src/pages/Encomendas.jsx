@@ -110,10 +110,19 @@ function Encomendas({ utilizador }) {
                         </strong>
                     </p>
 
+                    {/* Informação de entrega */}
+                    {utilizador.role === "seller" && (
+                        <>
+                            <p>Comprador: {e.buyer_name}</p>
+                            <p>Morada de entrega: {e.address}</p>
+                        </>
+                    )}
+
                     {utilizador.role === "buyer" && (
                         <p>Morada: {e.address}</p>
                     )}
 
+                    {/* Produtos da encomenda */}
                     {e.itens.map((p, i) => (
                         <p key={i}>
                             {p.name} — {p.quantity} x{" "}
