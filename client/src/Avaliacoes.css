@@ -1,0 +1,45 @@
+
+/* Avaliações dos produtos */
+.avaliacoes {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border: 1px solid #d1e7d8;
+    border-radius: 12px;
+}
+
+.avaliacoes h2 {
+    color: #166534;
+}
+
+.form-avaliacao {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    background: #f0fdf4;
+    border-radius: 10px;
+}
+
+.form-avaliacao select,
+.form-avaliacao textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    border: 1px solid #a7d7b6;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.form-avaliacao button {
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.comentario {
+    border-top: 1px solid #d1e7d8;
+    padding: 15px 0;
+}
